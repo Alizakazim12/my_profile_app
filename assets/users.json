@@ -1,0 +1,13 @@
+{
+  "user": {
+    "name": "Ali Sher",
+    "profession": "Flutter Developer",
+    "bio": "Passionate about building beautiful and responsive mobile apps with Flutter. Focused on clean UI and maintainable code.",
+    "email": "alesher2277@gmail.com",
+    "phone": "+92 34441 95299",
+    "location": "Gilgit, Pakistan",
+    "skills": ["Dart", "Flutter", "REST APIs", "Git", "UI/UX"],
+    "education": ["BS Computer Science - Karakoram International University"],
+    "hobbies": ["Photography", "Reading", "Hiking"]
+  }
+}
